@@ -1,0 +1,5 @@
+# Your own profile list (account names). Share profiles.example.json instead.
+profiles.json
+
+# Logs
+*.log

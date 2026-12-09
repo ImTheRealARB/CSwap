@@ -1,0 +1,7 @@
+{
+  "profiles": [
+    { "name": "Personal", "label": "P", "color": "#1C7ED6", "default": true  },
+    { "name": "Work",     "label": "W", "color": "#C2255C", "default": false },
+    { "name": "Client",   "label": "C", "color": "#2B8A3E", "default": false }
+  ]
+}
