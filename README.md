@@ -13,6 +13,11 @@
 
 </div>
 
+
+<p align="center">
+  <img src="docs/screenshots/cswap-taskbar.png" alt="Three Claude taskbar buttons, each with its own coloured badge: Personal, Work and Client" width="720">
+</p>
+
 ---
 
 ## Why
@@ -162,7 +167,7 @@ Data CSwap creates on your machine lives in `%USERPROFILE%\.cswap\` (app copy, p
 No. Every profile signs in to an account you already have, and each account keeps its own plan and limits. CSwap only saves you from signing in and out.
 
 **Is this an official Anthropic tool?**
-No. CSwap is an independent project and is not affiliated with or endorsed by Anthropic. "Claude" is a trademark of Anthropic. The icons are generated locally from the logo in your own Claude install; no Anthropic artwork is shipped in this repo.
+No. CSwap is an independent project and is not affiliated with or endorsed by Anthropic. "Claude" is a trademark of Anthropic. The icons are generated locally from the logo in your own Claude install. The code ships no Anthropic artwork; the README screenshot only shows icons generated that way.
 
 **Can I give each profile its own skills or Claude Code MCP servers?**
 Not at the moment. Claude Code reads those from your user folder, which all profiles share. Desktop MCP servers and extensions are already per profile.
